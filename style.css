@@ -1,0 +1,113 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #c2bebe;
+  text-align: center;
+  padding: 50px;
+}
+
+.container {
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  max-width: 400px;
+  margin: auto;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+input {
+  padding: 10px;
+  width: 70%;
+  margin-right: 5px;
+}
+
+button {
+  padding: 10px;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  background: #eee;
+  margin: 5px 0;
+  padding: 10px;
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+}
+
+.dark-mode {
+  background-color: #1e1e1e;
+  color: #f4f4f4;
+}
+
+.dark-mode .container {
+  background-color: #2c2c2c;
+  box-shadow: 0 0 10px rgba(255,255,255,0.1);
+}
+
+.dark-mode input,
+.dark-mode button {
+  background-color: #444;
+  color: #fff;
+  border: none;
+}
+.dark-mode li {
+  background-color: #3a3a3a;
+}
+#toggleMode {
+  margin-top: 20px;
+}
+
+button {
+  cursor: pointer;
+}
+
+li button {
+  background-color: #ff4d4d;
+  color: white;
+  border: none;
+  padding: 5px;
+  border-radius: 4px;
+}
+li button:hover {
+  background-color: #ff1a1a;
+}
+
+#clearTasks {
+  margin-top: 10px;
+  background-color: #ff9900;
+  color: white;
+  border: none;
+  padding: 10px;
+  border-radius: 4px;
+}
+
+#clearTasks:hover {
+  background-color: #e68a00;
+}
+
+/* Mark completed tasks visually */
+.done {
+  text-decoration: line-through;
+}
+
+/* Checkbox next to task text */
+li input[type="checkbox"] {
+  margin-right: 10px;
+  width: 18px;
+  height: 18px;
+}
+
+li span {
+  flex: 1;
+  text-align: left;
+  cursor: pointer;
+}
+
+#clearTasks:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
